@@ -29,8 +29,11 @@ ID选择器只能应用一个对象，而类选择器是可以应用到多个样
 </div>
 ```
 外部样式表  
- 1. 创建外部.css文件
- 2. 链接到外部css
+ 1. 创建外部.css文件  
+```html
+ p{color:red; font-size:16p}  
+```  
+ 2. 链接到外部css  
 
 ```html
 <link rel="stplesheet" herf= "style.css" type="text/css"/>
