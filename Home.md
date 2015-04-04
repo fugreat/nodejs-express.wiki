@@ -12,7 +12,8 @@ html选择器、id选择器、类选择器、属性选择器
 基本css用法    h1 {color:red;font-size:14px;}  
 id选择器与类选择器区别：
 ID选择器只能应用一个对象，而类选择器是可以应用到多个样式中。
-直接样式表
+
+直接样式表   
 ```html   
 <p style="color:red;font-size=16p"> 样式测试 </p> 
 ```  
@@ -28,8 +29,11 @@ ID选择器只能应用一个对象，而类选择器是可以应用到多个样
 </div>
 ```
 外部样式表  
-```html
+ 1. 创建外部.css文件
+ 2. 链接到外部css
 
+```html
+<link rel="stplesheet" herf= "style.css" type="text/css"/>
 ```
 
 </markdown>
