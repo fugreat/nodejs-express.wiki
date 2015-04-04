@@ -33,6 +33,17 @@ ID选择器只能应用一个对象，而类选择器是可以应用到多个样
 ```html
  p{color:red; font-size:16p}  
 ```  
+1.1 外部样式表选择的几种情况
+```html
+        *{font-family: "arial"}         所有对象
+        .test{color:red;size:18pt}     class=text
+        p{color:red; font-size:16p}    html选择器
+        p,span{color:bule; size:18pt}   或
+        p span{color:green; size:18pt}  且
+        p#id123{color:darkorange; size:18pt}  段落，id=id123
+        p.test{color:brown; size:18pt}
+        p#hello span{color:red; size:30pt}
+```
  2. 链接到外部css  
 
 ```html
