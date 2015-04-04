@@ -5,10 +5,13 @@
 概念  
 ###语法  
 [css2在线手册连接](http://www.mb5u.com/tool/css2/)   
+[css3在线手册连接](http://www.mb5u.com/tool/css3/)   
 
 四种选择器  
 html选择器、id选择器、类选择器、属性选择器  
-    h1 {color:red;font-size:14px;}  
+基本css用法    h1 {color:red;font-size:14px;}  
+id选择器与类选择器区别：
+ID选择器只能应用一个对象，而类选择器是可以应用到多个样式中。
   
   
 </markdown>
